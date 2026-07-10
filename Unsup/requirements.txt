@@ -1,0 +1,8 @@
+numpy
+pandas
+transformers
+openai
+python-dotenv
+unidecode
+scikit-learn
+torch
